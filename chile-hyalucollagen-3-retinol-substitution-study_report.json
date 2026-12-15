@@ -865,5 +865,9 @@
       ],
       "conclusion": "Le complexe Hyalucollagen-3 de RIMAN INCELLDERM démontre une forte acceptation de la texture et une confiance réglementaire au Chili, en particulier parmi les segments aisés et B2B. Cependant, un scepticisme important persiste concernant son efficacité par rapport au rétinol et la validité de ses affirmations d'hydratation, entraînant un NPS négatif (-26,0). Pour surmonter ces obstacles, RIMAN doit prioriser une communication transparente basée sur les données, incluant des résultats avant/après visibles et des recommandations de dermatologues. Aborder le « doute sur l'efficacité » grâce à des preuves cliniques localisées est essentiel pour convertir les utilisateurs passifs en défenseurs actifs sur le marché compétitif de l'anti-âge chilien."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
